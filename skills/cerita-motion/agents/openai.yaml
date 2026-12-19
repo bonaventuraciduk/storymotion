@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cerita Motion"
+  short_description: "Animasi cat air 2,5D dan komedi kartun 3D"
+  default_prompt: "Gunakan $cerita-motion untuk membuat video pendek dengan karakter orisinal."
